@@ -10,7 +10,7 @@
 <main>
 
 <h1>Privacy Policy</h1>
-<p class="quiet">Detour, by C FISH ENTERPRISES LLC. Last updated 13 November 2026.</p>
+<p class="quiet">Detour, by C FISH ENTERPRISES LLC. Last updated 22 November 2026.</p>
 
 <p>Detour is a counter. It records the times you tap a button and the answers you gave when you set it up. That is all it is for, and this page says plainly what happens to that information.</p>
 
@@ -19,12 +19,14 @@
   <li><strong>Your taps.</strong> The time of each craving you log, and whether you marked it beaten or a slip.</li>
   <li><strong>Your answers.</strong> How many times a week you said you eat the habit, what an order costs you, your reason, the times of day you chose, the word you use for the habit, and the date you started.</li>
   <li><strong>How the app is used, counted anonymously.</strong> Detour records a short list of things that happen — a screen in setup being reached, a craving logged, a craving beaten or an order logged, a nightly check-in answered, the app being opened — each with the time it happened. These are attached to a random identifier created on your phone the first time the app runs. It identifies that installation of the app and nothing else: it is not an advertising identifier, it is not shared with anyone, it is never matched against your name, your email or your Apple account, and deleting the app ends it for good.</li>
+  <li><strong>Feedback, only if you send it.</strong> Detour has a Send feedback button. If you use it, we receive the message you typed, your email address if you chose to add one so that we can reply, and four details about your phone that help us fix what you describe: the app version, the model of iPhone, the iOS version, and how many days ago the app was installed. Nothing else goes with it — not your day count, your taps, your answers or your account.</li>
   <li><strong>Your account, only if you sign in.</strong> Sign in with Apple is optional. If you use it, we receive an identifier from Apple and, if you allow it, an email address — which may be one of Apple's private relay addresses. We do not send email to it.</li>
 </ul>
 
 <h2>Where it is kept</h2>
 <p>Your taps and your answers are stored on your iPhone. Detour works completely offline and never waits for a network to record a tap.</p>
 <p>The anonymous usage counts above are sent to our own database, run for us by Supabase, in batches when there is a connection. They are used to answer two questions and nothing else: whether people finish setting the app up, and whether they come back. They are not used to build a profile of you, and they are never combined with your account even if you have one.</p>
+  <p>Feedback you send is stored in that same database, and copied into a private Google Sheet, run for us by Google, which only we can open and which is where we read it. It is used to fix and improve Detour and, if you gave an email address, to reply to you, and for nothing else. If the message cannot be sent straight away it waits on your iPhone and is sent the next time you open the app. So that nobody can flood us with messages, the database also notes, for one day, a scrambled form of your installation identifier and the time it last sent feedback. That note is kept apart from the messages themselves.</p>
 <p>If you sign in with Apple, a copy is also stored on our behalf by Supabase, so that your streak survives a lost or replaced phone. Rules on that database mean your rows can only be read by your own signed-in account.</p>
 
 <h2>What Detour does not do</h2>
@@ -32,11 +34,14 @@
   <li>No advertising, and no advertising identifiers.</li>
   <li>No third-party analytics or tracking service. The usage counts described above go to our own database and to no one else.</li>
   <li>No tracking across other apps or websites, and nothing that would allow it.</li>
-  <li><strong>Nothing you wrote or chose is ever counted.</strong> Your reason, your plan for what to do instead, the word you use for the habit, what you spend, and what you said set off an order: none of these leaves your phone except as your own backup, if you sign in.</li>
+  <li><strong>Nothing you wrote or chose is ever counted.</strong> Your reason, your plan for what to do instead, the word you use for the habit, what you spend, and what you said set off an order: none of these leaves your phone except as your own backup, if you sign in. A feedback message is the one thing you write that we read, and only because you pressed Send.</li>
   <li>Your information is never sold, rented, or shared for anyone else's marketing.</li>
   <li>No health or medical information is collected. Detour counts your own taps and makes no claim about your health.</li>
 </ul>
 
+  <h2>App restriction</h2>
+  <p>App restriction is optional and is off until you turn it on. If you do, Detour uses Apple's Screen Time tools on your iPhone to show a block screen over the apps you pick. Apple asks for your permission first. Apple does not tell Detour which apps you picked: it hands Detour sealed tokens that only your iPhone can read, and Detour hands them straight back to Apple. Nothing about the apps you picked, or about when you open them, leaves your phone. If you press a button on the block screen, the time you pressed it is written down on your phone and nowhere else. Turning App restriction off removes every block screen at once.</p>
+  
 <h2>Payments</h2>
 <p>Detour is free and takes no payments. We hold no payment or purchase information about you, and no payment company is involved.</p>
 
@@ -50,6 +55,7 @@
   <li>If you never signed in, <strong>Erase everything on this phone</strong> clears what is on the device.</li>
 </ul>
 <p>Deleting the app removes the random installation identifier, so nothing further is recorded. Usage counts already recorded cannot be traced back to you to be removed, because they were never attached to anything that identifies you — that is the point of counting them the way we do. If you would rather they were deleted anyway, write to the address below with the date you installed the app and we will remove what we can find.</p>
+  <p>Feedback you have sent is not attached to your account or to your phone, so deleting the app or your account does not remove it, and we cannot find it by looking you up. To have a message removed, write to the address below and tell us roughly when you sent it, or the email address you gave with it, and we will delete it. A message that is still waiting on your iPhone to be sent is removed by either of the two options above.</p>
 <p>Deleting removes the data. We keep no backup copy of a deleted account.</p>
 
 <h2>Children</h2>
